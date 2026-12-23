@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erlangga Sulaiman — Data Engineering Portfolio</title>
+<meta name="description" content="Erlangga Sulaiman — mechanical engineer moving into data engineering. AWS, PySpark, Airflow, SQL and Python projects, with a background in technical service operations.">
+<link rel="canonical" href="https://erlanggasulaiman.my/">
+<meta property="og:title" content="Erlangga Sulaiman — Data Engineering Portfolio">
+<meta property="og:description" content="End-to-end data pipelines on AWS, built by a mechanical engineer with a service-operations background.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erlanggasulaiman.my/">
+<style>
+  :root{--ink:#17202a;--muted:#5b6b7a;--line:#e3e9ee;--accent:#0b6e4f;--bg:#fbfcfd;--card:#fff}
+  *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  main{max-width:820px;margin:0 auto;padding:56px 22px 72px}
+  .kicker{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--accent);font-weight:700}
+  h1{font-size:42px;line-height:1.12;margin:10px 0 12px}
+  .lede{font-size:19px;color:var(--muted);max-width:680px}
+  .links{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 8px}
+  .links a{border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;padding:9px 16px;border-radius:999px;font-weight:600}
+  .links a.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  h2{font-size:24px;margin:46px 0 6px} .sub{color:var(--muted);margin:0 0 18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:34px}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .card h3{margin:0 0 8px;font-size:18px;line-height:1.35}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .tags{margin-top:14px;display:flex;gap:6px;flex-wrap:wrap}
+  .tag{font-size:12px;background:#eef5f1;color:var(--accent);padding:3px 9px;border-radius:999px;font-weight:600}
+  .card a{color:var(--accent);font-weight:700;text-decoration:none}
+  ul{padding-left:20px;color:var(--muted)} li{margin:6px 0}
+  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Johor Bahru, Malaysia</div>
+  <h1>Erlangga Sulaiman</h1>
+  <p class="lede">Mechanical engineer moving into data engineering. I build end-to-end pipelines on AWS with Python, PySpark, SQL and Airflow — and I bring a service-operations background, so I care whether the numbers are trustworthy, not just whether the job ran.</p>
+  <p class="sub" style="margin-top:14px"><strong style="color:var(--accent)">Open to data engineering roles</strong> — Johor Bahru, Kuala Lumpur or remote, especially operations, manufacturing and factory analytics.</p>
+  <div class="links">
+    <a class="primary" href="https://github.com/5ftwt82www-oss">GitHub</a>
+    <a href="mailto:erlangga.s@outlook.com">erlangga.s@outlook.com</a>
+  </div>
+
+  <h2>Projects</h2>
+  <p class="sub">Built end to end, with the reasoning documented in each repo. Simulated data is labelled as simulated.</p>
+  <div class="grid">
+    <section class="card">
+      <h3>Malaysia E-Hailing &amp; Fuel Price Pipeline on AWS</h3>
+      <p>Joined 102,000 simulated e-hailing trips with real weekly fuel prices from data.gov.my. PySpark on AWS Glue cleaned the data to 96,538 trips, modelled as a star schema in a Bronze/Silver/Gold data lake on S3, queried with Athena and visualised in Looker Studio.</p>
+      <div class="tags"><span class="tag">AWS Glue</span><span class="tag">PySpark</span><span class="tag">S3</span><span class="tag">Athena</span></div>
+      <p style="margin-top:14px"><a href="https://github.com/5ftwt82www-oss/myride-fuel-pipeline">View repo →</a></p>
+    </section>
+    <section class="card">
+      <h3>Malaysia Offshore Gas SCADA Telemetry Pipeline</h3>
+      <p>Apache Airflow batch pipeline over simulated SCADA telemetry for Sarawak offshore fields, with a data-quality gate flagging wellhead pressure drops and H<sub>2</sub>S spikes, exported as Hive-partitioned Parquet to S3 for Athena.</p>
+      <div class="tags"><span class="tag">Airflow</span><span class="tag">Python</span><span class="tag">Parquet</span><span class="tag">Data quality</span></div>
+      <p style="margin-top:14px"><a href="https://github.com/5ftwt82www-oss/malaysia-offshore-scada-pipeline">View repo →</a></p>
+    </section>
+    <section class="card">
+      <h3>Serverless Weather ETL on AWS</h3>
+      <p>EventBridge triggers a Python Lambda hourly to ingest OpenWeatherMap data for five cities into S3 as date-partitioned NDJSON, catalogued by Glue Crawler and queried in Athena.</p>
+      <div class="tags"><span class="tag">Lambda</span><span class="tag">EventBridge</span><span class="tag">S3</span><span class="tag">Athena</span></div>
+      <p style="margin-top:14px"><a href="https://github.com/5ftwt82www-oss/aws-weather-etl-pipeline">View repo →</a></p>
+    </section>
+    <section class="card">
+      <h3>Machine Downtime Log Cleaning &amp; Analysis</h3>
+      <p>Cleaned a deliberately messy factory downtime log (synthetic data) with pandas, documenting ten data-quality issues and why each fix was chosen, then analysed it in Excel to find the machine, cause and line needing attention.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">Excel</span><span class="tag">Manufacturing</span></div>
+      <p style="margin-top:14px"><a href="https://github.com/5ftwt82www-oss/machine-downtime-cleaning">View repo →</a></p>
+    </section>
+  </div>
+
+  <h2>Background</h2>
+  <ul>
+    <li><strong>IBM Data Engineering programme</strong> — completed 2026. ETL (MySQL → PostgreSQL), PySpark, Airflow, MongoDB, Cassandra.</li>
+    <li><strong>Service Executive, Machines Service Sdn Bhd (2023–2026)</strong> — Apple Authorised Service Provider operations. Self-taught Power Automate to build technician follow-up notifications on days 3, 6, 9, 10 and 14 from Salesforce exports via SharePoint.</li>
+    <li><strong>Bachelor's in Mechanical Engineering</strong>, Multimedia University (2016). Diploma in Ship Construction and Maintenance, UniKL.</li>
+    <li>Strong in Excel; SQL and Python in active practice. Interested in operations, manufacturing and factory analytics.</li>
+  </ul>
+
+  <footer>erlanggasulaiman.my · Built as a single static page — no tracking, no cookies.</footer>
+</main>
+</body>
+</html>
